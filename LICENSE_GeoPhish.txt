@@ -1,0 +1,9 @@
+Copyright (c) 2025 Linkuss
+
+This project is created for educational and personal testing purposes only.
+
+Permission is hereby granted to the user to use, copy, and modify this software for personal and non-commercial purposes.
+
+Commercial use, redistribution, or use for malicious activities such as phishing, unauthorized data collection, or exploitation is strictly prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

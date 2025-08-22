@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: geophish
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: TEMPLATE_ID
+        value: "1"
+    autoDeploy: true
